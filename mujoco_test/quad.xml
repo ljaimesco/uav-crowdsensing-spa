@@ -1,0 +1,18 @@
+<mujoco model="delivery quadrotor">
+  <option timestep="0.005" gravity="0 0 -9.81" integrator="implicitfast"><flag contact="disable"/></option>
+  <worldbody>
+    <body name="uav" pos="0 0 20">
+      <freejoint/>
+      <inertial pos="0 0 0" mass="4" diaginertia="0.08 0.08 0.14"/>
+      <geom type="box" size=".15 .15 .06" contype="0" conaffinity="0" mass="0"/>
+      <site name="r1" pos=" .25  .25 0"/><site name="r2" pos="-.25  .25 0"/>
+      <site name="r3" pos="-.25 -.25 0"/><site name="r4" pos=" .25 -.25 0"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <general site="r1" gear="0 0 1 0 0  .016" dyntype="filterexact" dynprm=".05" ctrllimited="true" ctrlrange="0 20"/>
+    <general site="r2" gear="0 0 1 0 0 -.016" dyntype="filterexact" dynprm=".05" ctrllimited="true" ctrlrange="0 20"/>
+    <general site="r3" gear="0 0 1 0 0  .016" dyntype="filterexact" dynprm=".05" ctrllimited="true" ctrlrange="0 20"/>
+    <general site="r4" gear="0 0 1 0 0 -.016" dyntype="filterexact" dynprm=".05" ctrllimited="true" ctrlrange="0 20"/>
+  </actuator>
+</mujoco>
