@@ -41,7 +41,9 @@ in the paper are included in `results/`, so the tables and figures can be rebuil
 | Table 12 (larger fleets) | `revision_experiments.py fleet` | `rev_fleet.csv` |
 | Fig. 5 (lost messages) | `revision_experiments.py loss` | `rev_loss.csv` |
 | Payment timing, late messages, budgets set on other missions | `extra_checks.py` | `rev_extra.json` |
+| Number of messages for larger fleets | `message_count.py` | `messages.json` |
 | Table 13 (simulated flights) | `mujoco_test/flight_test.py` | `mujoco.json` |
+| Extra battery margin in wind | `mujoco_test/wind_margin.py` | `wind_margin.json` |
 | Table 14 (stop time) | `stop_time.py` | `rev_stop.csv` |
 
 On 2 cores, `experiments.py` takes about 2 minutes, `revision_experiments.py` about 15, and the MuJoCo flights about

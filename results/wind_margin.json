@@ -1,0 +1,74 @@
+[
+ {
+  "margin": 0.0,
+  "detours": 4505,
+  "below": 38,
+  "because_of_detour": 18,
+  "worst_wh": -4.320669733283378,
+  "overdue": 21.651960073627002,
+  "overdue_change": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "margin": 0.5,
+  "detours": 4500,
+  "below": 34,
+  "because_of_detour": 16,
+  "worst_wh": -3.529714733412387,
+  "overdue": 21.67358709949554,
+  "overdue_change": [
+   0.021627025868532802,
+   0.08121974086087025
+  ]
+ },
+ {
+  "margin": 1.0,
+  "detours": 4490,
+  "below": 28,
+  "because_of_detour": 13,
+  "worst_wh": -2.9836536498583115,
+  "overdue": 21.70176057650283,
+  "overdue_change": [
+   0.04980050287582651,
+   0.08985317718350924
+  ]
+ },
+ {
+  "margin": 2.0,
+  "detours": 4464,
+  "below": 13,
+  "because_of_detour": 10,
+  "worst_wh": -2.306476167783522,
+  "overdue": 21.89263374668517,
+  "overdue_change": [
+   0.2406736730581686,
+   0.22162737239332578
+  ]
+ },
+ {
+  "margin": 3.0,
+  "detours": 4421,
+  "below": 5,
+  "because_of_detour": 4,
+  "worst_wh": -2.306476167783522,
+  "overdue": 22.278816090793235,
+  "overdue_change": [
+   0.6268560171662316,
+   0.27640136663077
+  ]
+ },
+ {
+  "margin": 5.0,
+  "detours": 4343,
+  "below": 0,
+  "because_of_detour": 0,
+  "worst_wh": 1.2567668294121184,
+  "overdue": 22.900810185167142,
+  "overdue_change": [
+   1.2488501115401436,
+   0.37347429267122323
+  ]
+ }
+]
